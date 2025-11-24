@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Agent Rahim",
+    "phone": "+88017XXXXXXXX",
+    "area": "Dhaka",
+    "rating": 4.8,
+    "status": "active",
+    "notes": "24/7 support, fast verification"
+  },
+  {
+    "id": 2,
+    "name": "Agent Karim",
+    "phone": "+88016YYYYYYYY",
+    "area": "Chattogram",
+    "rating": 4.5,
+    "status": "active",
+    "notes": "excellent withdrawal speed"
+  },
+  {
+    "id": 3,
+    "name": "Agent Sultana",
+    "phone": "+88018ZZZZZZZZ",
+    "area": "Sylhet",
+    "rating": 4.2,
+    "status": "inactive",
+    "notes": "temporarily unavailable"
+  }
+]

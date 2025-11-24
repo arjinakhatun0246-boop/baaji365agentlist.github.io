@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Agent List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Agent List</h1>
+    <div class="controls">
+      <input id="searchBox" placeholder="Search name, area or phone..." />
+      <select id="filterStatus">
+        <option value="all">All status</option>
+        <option value="active">Active</option>
+        <option value="inactive">Inactive</option>
+      </select>
+      <select id="sortBy">
+        <option value="rating_desc">Top rated</option>
+        <option value="rating_asc">Lowest rating</option>
+        <option value="name_asc">Name A→Z</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section id="list" class="grid"></section>
+    <div id="empty" class="empty hidden">কোনো এজেন্ট মিলছে না।</div>
+  </main>
+
+  <footer class="footer">
+    <small>Created with ♥ — GitHub Pages deployment ready</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
